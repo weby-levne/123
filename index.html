@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f3ef">
+  <meta name="description" content="PIXELFORGE – nezávislé digitální studio zaměřené na vývoj webů, aplikací, her a digitálního designu.">
+  <meta property="og:title" content="PIXELFORGE — Digitální tvorba bez hranic">
+  <meta property="og:description" content="Weby, aplikace, hry a digitální design.">
+  <meta property="og:type" content="website">
+  <title>PIXELFORGE — Digitální tvorba</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#domu" aria-label="PIXELFORGE – úvod">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+        <rect x="3" y="3" width="58" height="58" rx="8" fill="currentColor"/>
+        <path d="M17 17h30v9H27v12h20v9H17V17Z" fill="#f4f3ef"/>
+        <path d="M37 17h10v10H37z" fill="#a9b8a5"/>
+      </svg>
+      <span>PIXELFORGE</span>
+    </a>
+    <button class="menu-toggle" aria-label="Otevřít navigaci" aria-expanded="false" aria-controls="main-nav">
+      <span></span><span></span>
+    </button>
+    <div class="header-tools" aria-label="Nastavení vzhledu a jazyka">
+      <button class="tool-toggle theme-toggle" type="button" aria-label="Přepnout světlý a tmavý režim" title="Světlý / tmavý režim">
+        <svg class="theme-icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.7"/><path d="M12 2v2.1M12 19.9V22M4.93 4.93l1.48 1.48m11.18 11.18 1.48 1.48M2 12h2.1m15.8 0H22M4.93 19.07l1.48-1.48M17.59 6.41l1.48-1.48"/></svg>
+        <svg class="theme-icon icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.1A8.6 8.6 0 0 1 8.9 3.8 8.7 8.7 0 1 0 20.2 15.1Z"/></svg>
+      </button>
+      <div class="language-switch" role="group" aria-label="Výběr jazyka">
+        <button class="language-button is-active" type="button" data-lang="cs" aria-label="Čeština" aria-pressed="true">
+          <svg viewBox="0 0 24 18" aria-hidden="true"><path d="M1 1h22v16H1z"/><path class="flag-white" d="M1 1h22v8H1z"/><path class="flag-red" d="M1 9h22v8H1z"/><path class="flag-blue" d="M1 1l10 8-10 8z"/></svg><span>CZ</span>
+        </button>
+        <button class="language-button" type="button" data-lang="en" aria-label="English" aria-pressed="false">
+          <svg viewBox="0 0 24 18" aria-hidden="true"><path class="uk-blue" d="M1 1h22v16H1z"/><path d="M1 1h22v16H1z"/><path class="uk-white" d="M1 1l22 16M23 1L1 17"/><path class="uk-red" d="M1 1l22 16M23 1L1 17"/><path class="uk-cross" d="M12 1v16M1 9h22"/></svg><span>EN</span>
+        </button>
+      </div>
+    </div>
+    <nav id="main-nav" class="main-nav" aria-label="Hlavní navigace">
+      <a href="#projekty" data-i18n="navProjects">Projekty</a>
+      <a href="#zamereni" data-i18n="navFocus">Zaměření</a>\n      <a href="#sluzby" data-i18n="navServices">Služby</a>
+      <a href="#studio" data-i18n="navStudio">Studio</a>
+      <a class="nav-contact" href="#kontakt"><span data-i18n="navContact">Kontakt</span> <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="domu">
+      <div class="hero-copy">
+        <h1 data-i18n="heroTitle">Nápady měníme<br><span>v digitální realitu.</span></h1>
+        <p class="hero-lead" data-i18n="heroLead">Tvoříme weby, aplikace, hry a digitální zážitky. PIXELFORGE je nezávislé studio postavené na zvědavosti, kreativitě a chuti posouvat vlastní schopnosti.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#projekty"><span data-i18n="heroProjects">Prohlédnout projekty</span> <span aria-hidden="true">↘</span></a>
+          <a class="text-link" href="#studio"><span data-i18n="heroAbout">Poznat studio</span> <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Abstraktní geometrická ilustrace">
+        <div class="art-frame">
+          <div class="art-grid"></div>
+          <div class="art-shape shape-one"></div>
+          <div class="art-shape shape-two"></div>
+          <div class="art-shape shape-three"></div>
+          <div class="art-label" data-i18n="artLabel">MYŠLENKA<br>→ REALIZACE</div>
+          <div class="art-index">PF / 001</div>
+        </div>
+      </div>
+      <div class="hero-bottom">
+        <span data-i18n="heroBottom">Digitální tvorba · Vývoj · Design</span>
+        <a href="#projekty" aria-label="Posunout na projekty">↓</a>
+      </div>
+    </section>
+
+    <section class="projects section-wrap section-space" id="projekty">
+      <div class="section-heading">
+        <div><p class="eyebrow" data-i18n="projectsEyebrow">01 / VÝBĚR PRÁCE</p><h2 data-i18n="projectsTitle">Projekty, které<br>vznikají z nápadů.</h2></div>
+        <p class="section-intro" data-i18n="projectsIntro">Přehled vlastních projektů z oblasti vzdělávání, her a digitálních produktů.</p>
+      </div>
+      <div class="filters" role="group" aria-label="Filtrovat projekty">
+        <button class="filter is-active" data-filter="all" data-i18n="filterAll">Vše</button>
+        <button class="filter" data-filter="app" data-i18n="filterApps">Aplikace</button>
+        <button class="filter" data-filter="game" data-i18n="filterGames">Hry</button>
+        <button class="filter" data-filter="web" data-i18n="filterWeb">Webové projekty</button>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card project-featured" data-category="app">
+          <a class="project-visual visual-studora" href="https://studora.freebuff.site" target="_blank" rel="noopener">
+            <div class="visual-top"><span>PF / 01</span><span data-i18n="tagEducation">VZDĚLÁVÁNÍ</span></div>
+            <div class="studora-mark">S<span>.</span></div>
+            <div class="visual-bottom"><span data-i18n="tagStudora">Učení, které dává smysl.</span><span>↗</span></div>
+          </a>
+          <div class="project-meta"><div><h3>STUDORA</h3><p data-i18n="studoraType">Vzdělávací platforma</p></div><span class="project-number">01</span></div>
+          <p class="project-description" data-i18n="studoraDesc">Platforma zaměřená na interaktivnější a přístupnější způsob učení.</p>
+          <a class="project-link" href="https://studora.freebuff.site" target="_blank" rel="noopener"><span data-i18n="visitProject">Navštívit projekt</span> <span>↗</span></a>
+        </article>
+
+        <article class="project-card" data-category="game">
+          <a class="project-visual visual-hockey" href="https://hockey-3d.freebuff.site" target="_blank" rel="noopener">
+            <div class="visual-top"><span>PF / 02</span><span data-i18n="tagGames">VÝVOJ HER</span></div>
+            <div class="rink"><div class="rink-line"></div><div class="rink-circle"></div><div class="rink-player player-a"></div><div class="rink-player player-b"></div></div>
+            <div class="visual-bottom"><span data-i18n="tagHockey">Rychlost. Přesnost. Hra.</span><span>↗</span></div>
+          </a>
+          <div class="project-meta"><div><h3>HOCKEY 3D</h3><p data-i18n="hockeyType">3D sportovní hra</p></div><span class="project-number">02</span></div>
+          <p class="project-description" data-i18n="hockeyDesc">Herní projekt s trojrozměrným hokejovým prostředím a důrazem na hratelnost.</p>
+          <a class="project-link" href="https://hockey-3d.freebuff.site" target="_blank" rel="noopener"><span data-i18n="visitProject">Navštívit projekt</span> <span>↗</span></a>
+        </article>
+
+        <article class="project-card" data-category="game">
+          <a class="project-visual visual-food" href="https://street-food-empire.freebuff.site" target="_blank" rel="noopener">
+            <div class="visual-top"><span>PF / 03</span><span data-i18n="tagSimulation">SIMULACE</span></div>
+            <div class="food-window"><div class="food-awning"></div><div class="food-counter"></div><div class="food-sign">STREET<br>FOOD</div></div>
+            <div class="visual-bottom"><span data-i18n="tagFood">Vlastní podnik. Vlastní pravidla.</span><span>↗</span></div>
+          </a>
+          <div class="project-meta"><div><h3>STREET FOOD EMPIRE</h3><p data-i18n="foodType">3D podnikatelská simulace</p></div><span class="project-number">03</span></div>
+          <p class="project-description" data-i18n="foodDesc">Simulace přípravy jídla, provozu stánku a postupného rozvoje vlastního podniku.</p>
+          <a class="project-link" href="https://street-food-empire.freebuff.site" target="_blank" rel="noopener"><span data-i18n="visitProject">Navštívit projekt</span> <span>↗</span></a>
+        </article>
+
+        <article class="project-card" data-category="web">
+          <a class="project-visual visual-price" href="https://pricehunter.freebuff.site" target="_blank" rel="noopener">
+            <div class="visual-top"><span>PF / 04</span><span data-i18n="tagDigital">DIGITÁLNÍ PRODUKT</span></div>
+            <div class="price-interface"><div class="price-search">Hledat produkt… <span>⌕</span></div><div class="price-lines"><i></i><i></i><i></i></div><div class="price-tag">− Kč</div></div>
+            <div class="visual-bottom"><span data-i18n="tagPrice">Najít. Porovnat. Rozhodnout.</span><span>↗</span></div>
+          </a>
+          <div class="project-meta"><div><h3>PRICEHUNTER</h3><p data-i18n="priceType">Porovnávání cen</p></div><span class="project-number">04</span></div>
+          <p class="project-description" data-i18n="priceDesc">Projekt zaměřený na vyhledávání produktů a porovnávání nabídek.</p>
+          <a class="project-link" href="https://pricehunter.freebuff.site" target="_blank" rel="noopener"><span data-i18n="visitProject">Navštívit projekt</span> <span>↗</span></a>
+        </article>
+      </div>
+      <p class="project-note" data-i18n="projectNote">Zobrazené projekty jsou nezávislé vývojové projekty. Jejich dostupnost a funkce se mohou v průběhu vývoje měnit.</p>
+    </section>
+
+    <section class="focus section-space" id="zamereni">
+      <div class="section-wrap">
+        <div class="section-heading">
+          <div><p class="eyebrow" data-i18n="focusEyebrow">02 / CO DĚLÁME</p><h2 data-i18n="focusTitle">Od prvního náčrtu<br>po funkční produkt.</h2></div>
+          <p class="section-intro" data-i18n="focusIntro">Propojujeme technické přemýšlení s vizuální tvorbou. Každý projekt je příležitostí něco nového vyzkoušet.</p>
+        </div>
+        <div class="focus-list">
+          <div class="focus-item"><span class="focus-no">01</span><h3 data-i18n="focusWeb">Webový vývoj</h3><p data-i18n="focusWebDesc">Responzivní weby a digitální prezentace.</p><span class="focus-arrow">↗</span></div>
+          <div class="focus-item"><span class="focus-no">02</span><h3 data-i18n="focusApp">Návrh aplikací</h3><p data-i18n="focusAppDesc">Rozhraní, uživatelská zkušenost a koncepty aplikací.</p><span class="focus-arrow">↗</span></div>
+          <div class="focus-item"><span class="focus-no">03</span><h3 data-i18n="focusGraphic">Grafický design</h3><p data-i18n="focusGraphicDesc">Loga, ikony, vizuální identita a digitální grafika.</p><span class="focus-arrow">↗</span></div>
+          <div class="focus-item"><span class="focus-no">04</span><h3 data-i18n="focusGames">Vývoj her</h3><p data-i18n="focusGamesDesc">Herní koncepty, prototypy a interaktivní světy.</p><span class="focus-arrow">↗</span></div>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="services section-wrap section-space" id="sluzby">
+      <div class="section-heading">
+        <div><p class="eyebrow" data-i18n="servicesEyebrow">03 / SLUŽBY A CENÍK</p><h2 data-i18n="servicesTitle">Digitální řešení<br>podle tvých potřeb.</h2></div>
+        <p class="section-intro" data-i18n="servicesIntro">Přehled oblastí, kterým se věnuji. Uvedené ceny jsou orientační a konečná nabídka závisí na rozsahu zadání.</p>
+      </div>
+      <div class="service-grid">
+        <article class="service-card">
+          <span class="service-index">01</span><h3 data-i18n="serviceWeb">Tvorba webových stránek</h3>
+          <p data-i18n="serviceWebDesc">Moderní responzivní prezentace, osobní weby a menší firemní stránky.</p>
+          <div class="service-price"><span data-i18n="from">Orientačně od</span><strong>2 500 Kč</strong></div>
+          <a class="service-cta" href="#kontakt" data-i18n="askService">Nezávazně poptat <span>↗</span></a>
+        </article>
+        <article class="service-card">
+          <span class="service-index">02</span><h3 data-i18n="serviceGraphic">Grafický design</h3>
+          <p data-i18n="serviceGraphicDesc">Loga, jednoduché vizuální identity, bannery a digitální grafika.</p>
+          <div class="service-price"><span data-i18n="from">Orientačně od</span><strong>500 Kč</strong></div>
+          <a class="service-cta" href="#kontakt" data-i18n="askService">Nezávazně poptat <span>↗</span></a>
+        </article>
+        <article class="service-card">
+          <span class="service-index">03</span><h3 data-i18n="serviceUi">UI / UX návrhy</h3>
+          <p data-i18n="serviceUiDesc">Návrhy obrazovek a přehledných rozhraní pro weby a aplikace.</p>
+          <div class="service-price"><span data-i18n="from">Orientačně od</span><strong>800 Kč</strong></div>
+          <a class="service-cta" href="#kontakt" data-i18n="askService">Nezávazně poptat <span>↗</span></a>
+        </article>
+        <article class="service-card">
+          <span class="service-index">04</span><h3 data-i18n="serviceApps">Návrh aplikací</h3>
+          <p data-i18n="serviceAppsDesc">Koncepty, prototypy a rozhraní menších digitálních aplikací.</p>
+          <div class="service-price"><span data-i18n="from">Orientačně od</span><strong>1 500 Kč</strong></div>
+          <a class="service-cta" href="#kontakt" data-i18n="askService">Nezávazně poptat <span>↗</span></a>
+        </article>
+      </div>
+      <p class="pricing-note" data-i18n="pricingNote">Ceny jsou pouze orientační příklady, nikoli závazná nabídka. Každé zadání se posuzuje individuálně.</p>
+    </section>
+
+    <section class="about section-wrap section-space" id="studio">
+      <div class="about-heading"><p class="eyebrow" data-i18n="aboutEyebrow">04 / O STUDIU</p><h2 data-i18n="aboutTitle">Malé studio.<br>Velké nápady.</h2></div>
+      <div class="about-content">
+        <p class="about-lead" data-i18n="aboutLead">PIXELFORGE je nezávislý tvůrčí projekt zaměřený na technologie, programování a digitální design.</p>
+        <p data-i18n="aboutText">Vzniká z chuti převádět nápady do funkčních podob, experimentovat s novými nástroji a neustále se zlepšovat. Důležitý je pro nás celý proces – od prvotní myšlenky přes návrh až po výsledek, který si lze skutečně vyzkoušet.</p>
+        <div class="principles"><span data-i18n="principle1">01 — Zvědavost</span><span data-i18n="principle2">02 — Tvořivost</span><span data-i18n="principle3">03 — Neustálé zlepšování</span></div>
+      </div>
+    </section>
+
+    <section class="contact section-space" id="kontakt">
+      <div class="section-wrap contact-inner">
+        <p class="eyebrow" data-i18n="contactEyebrow">05 / KONTAKT</p>
+        <h2 data-i18n="contactTitle">Máš nápad?<br><span>Pojďme ho rozvíjet.</span></h2>
+        <p data-i18n="contactIntro">Pro dotazy a zprávy můžeš využít e-mail.</p>
+        <a class="contact-email" href="mailto:info.webylevne@gmail.com">info.webylevne@gmail.com <span>↗</span></a>
+        <div class="inquiry-panel">
+          <div class="inquiry-heading"><h3 data-i18n="formTitle">Nezávazná poptávka</h3><p data-i18n="formIntro">Popiš svůj nápad. Připravím návrh dalšího postupu.</p></div>
+          <form id="inquiry-form">
+            <label><span data-i18n="formType">Typ projektu</span>
+              <select name="type" required>
+                <option value="" data-i18n="formChoose">Vyber typ projektu</option>
+                <option value="Webové stránky" data-value-cs="Webové stránky" data-value-en="Website" data-i18n="formWeb">Webové stránky</option>
+                <option value="Grafický design" data-value-cs="Grafický design" data-value-en="Graphic design" data-i18n="formGraphic">Grafický design</option>
+                <option value="UI / UX návrh" data-value-cs="UI / UX návrh" data-value-en="UI / UX design" data-i18n="formUi">UI / UX návrh</option>
+                <option value="Aplikace" data-value-cs="Aplikace" data-value-en="Application" data-i18n="formApp">Aplikace</option>
+                <option value="Jiné" data-value-cs="Jiné" data-value-en="Other" data-i18n="formOther">Jiné</option>
+              </select>
+            </label>
+            <label><span data-i18n="formName">Jméno nebo název projektu</span><input name="name" type="text" maxlength="100" required data-placeholder-cs="Např. nový web" data-placeholder-en="e.g. a new website" placeholder="Např. nový web"></label>
+            <label><span data-i18n="formEmail">Kontaktní e-mail</span><input name="email" type="email" maxlength="150" required placeholder="vas@email.cz"></label>
+            <label><span data-i18n="formDetails">Popis projektu a požadavků</span><textarea name="details" rows="5" maxlength="2500" required data-placeholder-cs="Co by měl projekt umět a jak by měl vypadat?" data-placeholder-en="What should the project do and look like?" placeholder="Co by měl projekt umět a jak by měl vypadat?"></textarea></label>
+            <button class="button button-light" type="submit"><span data-i18n="formSend">Odeslat zprávu</span><span aria-hidden="true">↗</span></button>
+            <p class="form-note" data-i18n="formNote">Zpráva se bezpečně odešle přes PIXELFORGE Mail. Tvůj e-mail použijeme pouze pro odpověď.</p>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer section-wrap">
+    <a class="brand" href="#domu"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+        <rect x="3" y="3" width="58" height="58" rx="8" fill="currentColor"/>
+        <path d="M17 17h30v9H27v12h20v9H17V17Z" fill="#f4f3ef"/>
+        <path d="M37 17h10v10H37z" fill="#a9b8a5"/>
+      </svg><span>PIXELFORGE</span></a>
+    <p data-i18n="footerText">Nezávislá digitální tvorba.</p>
+    <span>© <span id="year"></span> PIXELFORGE</span>
+    <a href="#domu" class="back-top" data-i18n="backTop">Zpět nahoru ↑</a>
+  </footer>
+</body>
+</html>
